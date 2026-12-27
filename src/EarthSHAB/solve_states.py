@@ -133,6 +133,8 @@ class SolveStates:
         :type el: float
         :param v: Velocity (m)
         :type v: float
+        :param coord: Current balloon position, used for the solar zenith angle
+        :type coord: dict
         :param alt_sp: Altitude Setpoint (m)
         :type alt_sp: float
         :param v_sp: Velocity Setpoint (m/s)

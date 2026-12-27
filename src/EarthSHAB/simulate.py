@@ -231,7 +231,7 @@ class BalloonSimulation:
                     self.T_i[i],
                     self.el[i],
                     self.v[i],
-                    self.coord,
+                    self.coords[i],  # current position, so the sun angle follows the balloon
                     self.alt_sp,
                     self.v_sp,
                 )
