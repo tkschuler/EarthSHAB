@@ -1,3 +1,10 @@
+unreleased
+===============================
+* Bug fix: the solar zenith angle used for the balloon's heating is now computed
+  at the balloon's current position instead of the launch site
+    * BEHAVIOR CHANGE: descent starts earlier for flights that drift east and
+      later for flights that drift west; short drifts change very little
+
 version 2.2.1
 ===============================
 * `gfs_collector.py` is now self-contained and no longer reads `config`
